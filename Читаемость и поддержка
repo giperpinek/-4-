@@ -1,0 +1,4 @@
+KOLVO_KUPE = 4
+
+mesto = int(input("Введите номер места:"))
+print((mesto -1) // KOLVO_KUPE + 1)
