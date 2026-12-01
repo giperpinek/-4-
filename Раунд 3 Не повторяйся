@@ -1,0 +1,10 @@
+import math
+
+def calculate_distance(x1, y1, x2, y2):
+    distance = (math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2))
+    return distance
+x1, y1 = map(float, input("Введите координаты первой точки(х, у): ").split())
+x2, y2 = map(float, input("Введите координаты второй точки(х, у): ").split())
+
+result = calculate_distance( x1, x2, y1, y2)
+print(f"Расстояние между точками: {result:.2f}")
