@@ -1,4 +1,6 @@
 #2
+import math 
+
 x1 = float(input("Введите данные x1: "))
 y1 = float(input("Введите данные y1: "))
 x2 = float(input("Введите данные x2: "))
